@@ -15,3 +15,7 @@ demo as well.
 This project aims to compare sales data between Calarado(Jim Heck) and Maryland(Shruti Reddy)
 It hopes to answer several questions about the performance of these regions
 Give a visual aids to demonstrate growth or trends in the datasets.
+
+Link to Video if you dont want to record it
+https://drive.google.com/file/d/18aPMC_dOiEM5fUHnZbPVwrklHXaJUPTo/view?usp=sharing
+
